@@ -1,0 +1,1086 @@
+* {
+    margin: 0;
+    /* background-color: #FDF8F1; */
+    font-family: sans-serif;
+}
+
+html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+#image1 {
+    display: flex;
+    flex-direction: column;
+    height: 93vh;
+    width: 95.5vw;
+    background-image: url(image1.webp);
+    background-size: cover;
+margin-left: 33px;
+margin-top: 25px;
+margin-bottom: 25px;
+    border-radius: 50px;
+   
+}
+nav {
+    display: flex;
+    height: 10%;
+    width: 100%;
+    background-color: rgba(240, 230, 140, 0);
+}
+#logo {
+    width: 20%;
+    height: 100%;
+    background-color: rgba(238, 130, 238, 0);
+}
+#dots {
+    position: relative;
+    left: 23px;
+    top:26px;
+    width: 11%;
+    height: 40%;
+    /* color: white; */
+    background-color: rgba(255, 235, 205, 0);
+    background-image: url(156168-removebg-preview.png);
+    background-size: cover;
+}
+#logo h3{
+    position: relative;
+    left: 60px;
+    color: white;
+    background-color: rgba(245, 245, 220, 0);
+}
+
+#main {
+    position: relative;
+    top: 5px;
+    display: flex;
+    width:60%;
+    height: 100%;
+      gap: 5px;
+ justify-content: center;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color: rgba(240, 248, 255, 0);
+}
+#main a {
+  font-weight: 80;
+   text-decoration: none;
+    color: white;
+    background-color: rgba(240, 248, 255, 0);
+
+}
+#shop {
+    width: 75px;
+height: 45px;
+border-radius: 30px;
+border: 1px solid white;
+}
+#cart {
+justify-content: center;
+    align-items: center;
+    position: relative;
+    top: 5px;
+    left: 35px;
+    font-weight: 80;
+    gap: 25px;
+    display: flex;
+    width: 20%;
+    height: 100%;
+    background-color: rgba(240, 255, 255, 0);
+}
+#cart p{
+    
+
+    color: white;
+    background-color: rgba(127, 255, 212, 0);
+}
+#bag {
+    display: flex;
+   
+    height: 40px;
+    width: 40px;
+    border-radius: 50px;
+    border: 1px solid white;
+    background-color: rgba(245, 245, 220, 0);
+    /
+}
+#basta {
+    position: relative;
+    left: 10px;
+    top: 6px;
+    height: 21px;
+    width: 21px;
+        background-color: rgba(245, 245, 220, 0);
+background-image: url(png-transparent-bag-icon-basket-icon-buy-icon-cart-icon-luggage-icon-shopping-icon-suitcase-icon-black-text-material-property-rectangle-square-removebg-preview.png);
+    background-size: cover; 
+}
+
+#girltext {
+    text-align: center;
+  position: relative;
+  top: 500px;
+    background-color: rgba(143, 143, 100, 0);
+}
+
+#girltext h1{
+    font-size: 3.8em;
+    background-color: rgba(143, 143, 100, 0);
+    color: white;
+    font-weight: 600;
+
+}
+#girltext h4{
+    color: rgb(184, 182, 182);
+    background-color: rgba(143, 143, 100, 0);
+font-weight: 100;
+}
+
+
+
+#page2 {
+    height: 100vh;
+    width: 100vw;
+    /* background-color: yellow; */
+}
+#toptext {
+    position: relative;
+    top: 20px;
+    height: 30%;
+    width: 100%;
+    text-align: center;
+    background-color: rgba(240, 248, 255, 0);
+}
+#toptext h2{
+font-weight: 500;
+background-color: rgba(240, 248, 255, 0);
+
+}
+
+#profile {
+    height: 14%;
+    width: 100%;
+    text-align: center;
+    /* background-color: rgb(111, 80, 32); */
+    line-height: 35px;
+}
+#profile h1{
+    color: rgb(11, 3, 3);
+    background-color: rgba(0, 0, 0, 0);
+    font-weight: 550;
+}
+#profile h4{
+    font-weight: 550;
+    color: rgb(128, 124, 124);
+    background-color: rgba(0, 0, 0, 0);
+
+}
+
+#social{
+    display: flex;
+height: 42% ;
+width: 100%;
+/* background-color: bisque; */
+}
+#boy1 {
+    position: relative;
+    left: 260px;
+    height: 60%;
+    width: 22%;
+    background-image: url(girl1.jpg);
+    background-size: cover;
+    border-radius: 25px;
+}
+#boy1 p{
+    position: relative;
+    top: 260px;
+    background-color: rgba(0, 0, 0, 0);
+    color: rgb(150, 150, 150);
+}
+#boy1 button {
+    display: flex;
+    position: relative;
+    top: 320px;
+height: 70px;
+width: 250px;
+border-radius: 40px;
+border: 1px solid gray;
+background-color:rgba(240, 255, 240, 0) ;
+font-size: 1.5em;
+justify-content: center;
+align-items: center;
+}
+
+#boy2 {
+    position: relative;
+    left: 280px;
+    height: 60%;
+    width: 22%;
+    background-image: url(girl2.jpg);
+    background-size: cover;
+    border-radius: 25px;
+}
+#boy2 p{
+    position: relative;
+    top: 260px;
+    background-color: rgba(0, 0, 0, 0);
+        color: rgb(150, 150, 150);
+
+}
+#boy2 button {
+    display: flex;
+    position: relative;
+    top: 300px;
+height: 70px;
+width: 250px;
+border-radius: 40px;
+border: 1px solid gray;
+background-color:rgba(240, 255, 240, 0) ;
+font-size: 1.5em;
+justify-content: center;
+align-items: center;
+}
+#boy3 {
+    position: relative;
+    left: 300px;
+    height: 60%;
+    width: 22%;
+    background-image: url(girl3.jpg);
+    background-size: cover;
+    border-radius: 25px;
+}
+#boy3 p{
+    position: relative;
+    left: 5px;
+    top: 260px;
+    background-color: rgba(0, 0, 0, 0);
+        color: rgb(150, 150, 150);
+}
+#boy3 button {
+    display: flex;
+    position: relative;
+    top: 320px;
+height: 70px;
+width: 250px;
+border-radius: 40px;
+border: 1px solid gray;
+background-color:rgba(240, 255, 240, 0) ;
+font-size: 1.5em;
+justify-content: center;
+align-items: center;
+}
+
+
+#page3 {
+position: relative;
+    height: 100vh;
+    width: 100vw;
+    /* background-color: yellow; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+}
+#all {
+    position: absolute;
+    top:-2%;
+     display: flex;
+    justify-content: center;
+    flex-direction: row;
+    align-items: center;
+    height: 15%;
+    width: 100%;
+    /* background-color: black; */
+}
+#product{
+    width: 210px;
+    height: 65px;
+   background-color: black;
+   color: white;
+   border-radius: 40px;
+   font-size: larger;
+
+}
+
+#kini {
+    top: 7%;
+    text-align: center;
+position: relative;
+    width: 85%;
+    height: 70%;
+    background-image: url(bgimage.jpg);
+    background-size: cover;
+    border-radius: 40px;
+    overflow: hidden;
+}
+#png{
+    height: 40%;
+    width: 100%;
+}
+img{
+    position: absolute;
+    top: 45%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+background-position: center;
+background-size: cover;
+height:80vh;
+width: 75vw;
+background-color: transparent;
+}
+#meet {
+    position: absolute;
+    left: 26%;
+    top: 10%;
+    font-size: 2em;
+    background-color: transparent;
+}
+#meet p{
+    color: #f892a4;
+        background-color: transparent;
+
+}
+
+#buy{
+    position: absolute;
+    left: 20%;
+    bottom: 8%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 13%;
+    width: 60%;
+    backdrop-filter: blur(10px);
+    background-color: #823c4986;
+    border-radius: 45px;
+   
+}
+#get {
+
+    width: 40%;
+
+}
+#usd {
+    display: flex;
+justify-content: center;
+align-items: center;
+    width: 60%;
+
+}
+
+
+
+#page4{
+    
+    position: relative;
+    padding-top: 30px;
+    text-align: center;
+
+    min-height: 100vh;
+    width: 100vw;
+    /* background-color: tomato; */
+}
+#head {
+    
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    height: 100vh;
+    width: 100px;
+    background-color: violet;
+
+}
+#page4 h1{
+    font-weight: 500;
+    font-size: 1.4em;
+}
+#page4 h3{
+    padding-bottom: 10px;
+    font-weight: 500;
+    font-size: 1em;
+}
+
+#health {
+    display: flex;
+position: absolute;
+left: 20%;
+bottom: 25%;
+    height: 60vh;
+    width: 60%;
+    background-color: #F2ECE2;
+    border-radius: 40px;
+}
+#mother {
+    position: relative;
+    width: 42%;
+    height: 100%;
+    background-color: lawngreen;
+    background-image: url(mother2.jpg);
+    background-size: cover;
+    border-radius: 40px;
+}
+#uterine {
+    position: absolute;
+    top: 75%;
+    left: 10%;
+    width: 60%;
+    height: 20%;
+    background-color: #939c9a91;
+    border-radius: 10px;
+        backdrop-filter: blur(10px);
+
+}
+#three {
+    text-align: left;
+    gap: 40px;
+    position: absolute;
+    left: 10%;
+    top: 60%;
+    display: flex;
+    justify-content: start;
+}
+#optimised {
+    width: 58%;
+    height: 100%;
+   
+}
+#redlight {
+    text-align: left;
+    height: 60%;
+    width: 100%;
+    /* background-color: rgb(19, 124, 19); */
+
+}
+#by {
+    position: relative;
+    display: flex;
+    text-align: left;
+    padding-bottom: 2%;
+}
+#tissue {
+    position: absolute;
+    height: 180%;
+    width: 41%;
+    background-color: transparent;
+    border: 1px solid #a49c91;
+    border-radius: 10px;
+    color: #a49c91;
+   top: 140%;
+   left: 8%;
+   text-align: left;
+   padding-left: 4%;
+ 
+
+}
+#hormones {
+     position: absolute;
+    height: 180%;
+    width: 41%;
+    background-color: transparent;
+    border: 1px solid #a49c91;
+    border-radius: 10px;
+    color: #a49c91;
+   top: 140%;
+   left: 52%;
+   text-align: left;
+   padding-left: 5%;
+}
+
+
+#sleep {
+    display: flex;
+position: absolute;
+left: 20%;
+bottom: -35%;
+    height: 60vh;
+    width: 60%;
+    background-color: #F2ECE2;
+    border-radius: 40px;
+}
+#sleepman {
+    position: relative;
+    width: 42%;
+    height: 100%;
+    background-color: lawngreen;
+    background-image: url(sleepman.jpg);
+    background-size: cover;
+    border-radius: 40px;
+
+}
+#score{
+    position: absolute;
+    left: 10%;
+    top: 80%;
+    height: 8%;
+    width: 60%;
+    background-color: lime;
+background-color: #939c9a91;
+    border-radius: 10px;
+        backdrop-filter: blur(10px);
+
+}
+#efficiency {
+     position: absolute;
+    left: 10%;
+    top: 90%;
+    height: 8%;
+    width: 60%;
+    background-color: lime;
+background-color: #939c9a91;
+    border-radius: 10px;
+        backdrop-filter: blur(10px);
+}
+
+#enhanced {
+    width: 58%;
+    height: 100%;
+}
+#deep {
+      text-align: left;
+    height: 60%;
+    width: 100%;
+    /* background-color: rgb(19, 124, 19); */
+}
+#cell{
+
+     position: relative;
+    display: flex;
+    text-align: left;
+    padding-bottom: 2%;
+}
+#long{
+    position: absolute;
+    height: 180%;
+    width: 28%;
+    background-color: transparent;
+    border: 1px solid #a49c91;
+    border-radius: 10px;
+    color: #a49c91;
+   top: 140%;
+   left: 8%;
+   text-align: left;
+   padding-left: 3%;
+}
+#neuron {
+     position: absolute;
+    height: 180%;
+    width: 28%;
+    background-color: transparent;
+    border: 1px solid #a49c91;
+    border-radius: 10px;
+    color: #a49c91;
+   top: 140%;
+   left: 37%;
+   text-align: left;
+   padding-left: 3%;
+}
+#balance {
+     position: absolute;
+    height: 180%;
+    width: 28%;
+    background-color: transparent;
+    border: 1px solid #a49c91;
+    border-radius: 10px;
+    color: #a49c91;
+   top: 140%;
+   left: 66%;
+   text-align: left;
+   padding-left: 3%;
+}
+
+
+#skin {
+    display: flex;
+position: absolute;
+left: 20%;
+bottom: -95%;
+    height: 60vh;
+    width: 60%;
+    background-color: #F2ECE2;
+    border-radius: 40px;
+}
+#sun {
+      position: relative;
+    width: 42%;
+    height: 100%;
+    background-color: lawngreen;
+    background-image: url(sungirl.jpg);
+    background-size: cover;
+    border-radius: 40px;
+}
+#sunnygirl {
+    top: 60%;
+    left: 8%;
+    position: absolute;
+    height: 30%;
+    width: 65%;
+    background-image: url(sunnygirl.png);
+    background-size: cover;
+    border-radius: 10px;
+}
+#youth {
+     width: 58%;
+    height: 100%;
+}
+#collagen {
+     text-align: left;
+    height: 60%;
+    width: 100%;
+    /* background-color: rgb(19, 124, 19); */
+}
+#accelerate {
+    position: relative;
+    display: flex;
+    text-align: left;
+    padding-bottom: 2%;
+}
+
+
+
+#gym {
+     display: flex;
+position: absolute;
+left: 20%;
+top: 197.5%;
+    height: 60vh;
+    width: 60%;
+    background-color: #F2ECE2;
+    border-radius: 40px;
+}
+#chick {
+    position: relative;
+    width: 43%;
+    height: 100%;
+    background-image: url(bodygirl.jpg);
+    background-size: cover;
+    border-radius: 40px;
+}
+#age{
+    display: flex;
+    position: absolute;
+    top: 75%;
+    left: 10%;
+    width: 70%;
+    height: 20%;
+    background-color: #939c9a91;
+    border-radius: 10px;
+        backdrop-filter: blur(10px);
+}
+#bio{
+    width: 50%;
+    height: 100%;
+    line-height: 30px;
+}
+#chrono{
+    width: 50%;
+    height: 100%;
+    line-height: 30px;
+}
+
+#extend{
+     width: 58%;
+    height: 100%;
+}
+#atp {
+      text-align: left;
+    height: 60%;
+    width: 100%;
+}
+#increase {
+     position: relative;
+    display: flex;
+    text-align: left;
+    padding-bottom: 2%;
+}
+
+
+
+#physical {
+     display: flex;
+position: absolute;
+left: 20%;
+top: 257.5%;
+    height: 60vh;
+    width: 60%;
+    background-color: #F2ECE2;
+    border-radius: 40px;
+}
+#man {
+    position: relative;
+    width: 42%;
+    height: 100%;
+    background-image: url(runman.jpeg);
+    background-size: cover;
+    border-radius: 40px;
+}
+#runman {
+       display: flex;
+    position: absolute;
+    top: 65%;
+    left: 10%;
+    width: 60%;
+    height: 30%;
+    background-image: url(watch.png);
+    background-size: cover;
+}
+#boost {
+    position: relative;
+    width: 58%;
+    height: 100%;
+}
+#hrv{
+    text-align: left;
+    height: 60%;
+    width: 100%;
+}
+#scores{
+    width: 100%;
+    position: absolute;
+    left: 0%;
+    display: flex;
+    text-align: left;
+    padding-bottom: 2%;
+    top: 55%;
+    background-color: transparent;
+}
+#reduce{
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    position: absolute;
+    height: 150%;
+    width: 41%;
+    background-color: transparent;
+    border: 1px solid #a49c91;
+    border-radius: 10px;
+    color: #a49c91;
+   top: 140%;
+   left: 8%;
+   text-align: left;
+   padding-top: 2%;
+   padding-left: 4%;
+}
+#hiv {
+    display: flex;
+    justify-content: start;
+    align-items: start;
+     padding-top: 2%;
+      padding-left: 5%;
+      position: absolute;
+    height: 150%;
+    width: 41%;
+    background-color: transparent;
+    border: 1px solid #a49c91;
+    border-radius: 10px;
+    color: #a49c91;
+   top: 140%;
+   left: 52%;
+   text-align: left;
+  
+}
+
+
+#page5{
+position: absolute;
+bottom: -300% ;
+    height: 60vh;
+    width: 100vw;
+    /* background-color: yellow; */
+}
+#help {
+    /* border: 2px solid black; */
+    border-radius: 40px;
+    display: flex;
+    position: absolute;
+    top: 20%;
+    left: 20%;
+    width: 60%;
+    height: 70%;
+    /* background-color: salmon; */
+}
+#brain {
+    width: 60%;
+    height: 100%;
+    
+}
+#picture {
+    width: 40%;
+    height: 100%;
+    background-image: url(therapy.jpg);
+    background-size: cover;
+    border-radius: 40px;
+}
+#brain1{
+    color:  #a49c91; ;
+    padding: 20px;
+    width: 90%;
+    height: 70%;
+}
+#brain2{
+    position: absolute;
+    bottom: 10%;
+    left: 2%;
+    padding: 10px;
+    text-align: left;
+    line-height: 10px;
+}
+
+
+#nohelp {
+    opacity: 0.5;
+    /* border: 2px solid black; */
+    border-radius: 40px;
+    display: flex;
+    position: absolute;
+    top: 20%;
+    left:  85%;
+    width: 60%;
+    height: 70%;
+    /* background-color: salmon; */
+}
+#nobrain {
+    width: 60%;
+    height: 100%;
+    
+}
+#nopicture {
+    width: 40%;
+    height: 100%;
+    background-image: url(therapy.jpg);
+    background-size: cover;
+    border-radius: 40px;
+}
+#nobrain1{
+    color:  #a49c91; ;
+    padding: 20px;
+    width: 90%;
+    height: 70%;
+}
+#nobrain2{
+    position: absolute;
+    bottom: 10%;
+    left: 2%;
+    padding: 10px;
+    text-align: left;
+    line-height: 10px;
+}
+
+#yeshelp {
+    opacity: 0.5;
+    /* border: 2px solid black; */
+    border-radius: 40px;
+    display: flex;
+    position: absolute;
+    top: 20%;
+    right: 85%;
+    width: 60%;
+    height: 70%;
+    /* background-color: salmon; */
+}
+#yesbrain {
+    width: 60%;
+    height: 100%;
+    
+}
+#yespicture {
+    width: 40%;
+    height: 100%;
+    background-image: url(red.webp);
+    background-size: cover;
+    border-radius: 40px;
+}
+#yesbrain1{
+    color:  #a49c91; ;
+    padding: 20px;
+    width: 90%;
+    height: 70%;
+}
+#yesbrain2{
+    position: absolute;
+    bottom: 10%;
+    left: 2%;
+    padding: 10px;
+    text-align: left;
+    line-height: 10px;
+}
+
+
+
+#page6{
+
+    position: absolute;
+    text-align: center;
+    bottom: -400%;
+    left: 10%;
+    height: 70vh;
+    width: 80%;
+    background-image: url(pinky.jpg);
+    background-size: cover;
+    border-radius: 50px;
+}
+#learn {
+    position: relative;
+    text-align: left;
+    padding-left: 5%;
+    padding-top: 10%;
+}
+#explore {
+    position: absolute;
+    left: 5%;
+    top: 70%;
+    width: 18%;
+    height: 12%;
+    border-radius: 40px;
+    border: none;
+}
+
+
+#page7{
+    display: flex;
+    position: absolute;
+    left: 17.5%;
+    bottom: -470%;
+    height: 50vh;
+    width: 65%;
+    /* background-color: turquoise; */
+}
+#book {
+    position: absolute;
+    top: 5%;
+    left: 5%;
+    width: 40%;
+    height: 100%;
+    line-height: 165%;
+}
+#free {
+    position: absolute;
+    left: 5%;
+    top: 45%;
+    width: 55%;
+    height: 15%;
+    border-radius: 40px;
+    border: none;
+    color: white;
+    background-color: black;
+}
+#when{
+    position: relative;
+    width: 60%;
+    height: 100%;
+}
+#affect .effect{
+    position: relative;
+    left: 65%;
+    width: 90%;
+    height: 9vh;
+    border-radius: 20px;
+    margin: 10px 15px;
+    text-align: left;
+    padding-left: 5%;
+    font-size: 0.95em;
+    border: none;
+}
+
+
+
+#lastpage {
+    
+    height: 90vh;
+    width: 90vw;
+    background-color: black;
+   position: absolute;
+   left: 5%;
+bottom: -580%;
+border-radius: 40px;
+margin-bottom:50px;
+}
+#lumi {
+    display: flex;
+    height: 50%;
+    width: 100%;
+  
+}
+#ig{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 20%;
+    height: 100%;
+}
+#chaardot{
+
+   height: 30%;
+   width: 100%;
+
+   text-align: left;
+
+   padding: 20%;
+
+}
+#in {
+    margin-top: 8%;
+    position: absolute;
+    top: 26%;
+    left: 15%;
+    height: 20%;
+    width: 95%;
+    background-image: url(Screenshot\ 2025-09-22\ at\ 12.57.04\ AM.png);
+    background-size: cover;
+}
+#combo {
+    margin-top: 13%;
+    position: absolute;
+    left: 20%;
+    top: 50%;
+    text-align: left;
+    line-height: 25px;
+    color: white;
+    font-size: smaller;
+}
+#tech {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    left: 30%;
+    width: 20%;
+    height: 50%;
+  
+    line-height: 40px;
+    color: white;
+}
+#ship{
+position: absolute;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+    left: 60%;
+    width: 20%;
+    height: 50%;
+  
+    line-height: 40px;
+    color: white;
+}
+
+#statement {
+    padding-top: 5%;
+    position: absolute;
+    left: 5%;
+    height: 10%;
+    width: 70%;
+text-align: left;
+    font-size: smaller;
+    color: rgba(255, 255, 255, 0.512);
+}
+#pay{
+    position: absolute;
+    top: 80%;
+    width: 100%;
+    height: 10%;
+    background-color: yellow;
+    background-image: url(visa.png);
+    background-size: cover;
+}
